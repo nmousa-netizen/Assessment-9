@@ -1,0 +1,13 @@
+1. Open SQL Server Management Studio 
+2. Connect to Northwind DB (Same DB as you used in Geek Week)
+
+3. Write a query that shows each employee’s first name and the 
+number of orders they have placed. Group the results by employee’s first name.
+
+Please copy & paste your SQL query below AND add an explanation of the query: 
+order details 
+ on orded details.orderid = employees. orderid
+ print (firstname + number)
+ * I try to get the first name from employee tabel and then get numberorders from orders table and i make sure they have main key in both of the table and it was order.id and group them and them
+
+4. For submission commit and push this .txt file to Github
